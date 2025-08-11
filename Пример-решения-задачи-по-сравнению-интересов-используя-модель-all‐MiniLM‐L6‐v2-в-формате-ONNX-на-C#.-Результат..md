@@ -69,3 +69,4 @@ double similarity = CosineSimilarity(embedding1, embedding2);
 
 // Результат: ~0.84
 
+Ссылка на репозиторий all-MiniLM-L6-v2: https://github.com/GladCom/SentenceSimilarity
